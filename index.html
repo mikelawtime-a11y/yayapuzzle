@@ -11,6 +11,9 @@
   <header>
     <h1>🧩 雅雅 Photo Puzzle</h1>
     <div class="controls">
+      <label>Picture
+        <select id="default-picture" aria-label="Choose a puzzle picture"></select>
+      </label>
       <label class="button upload">📷 Choose photo
         <input id="photo" type="file" accept="image/*">
       </label>
@@ -27,7 +30,7 @@
       <button id="shuffle">🔀 New game</button>
       <label class="hint"><input id="hint" type="checkbox" checked> Show guide</label>
     </div>
-    <p id="message" role="status" aria-live="polite">Choose a photo or play with the sample picture!</p>
+    <p id="message" role="status" aria-live="polite">Choose a picture or upload your own photo!</p>
   </header>
   <main>
     <section>
